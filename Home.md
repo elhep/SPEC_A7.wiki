@@ -6,7 +6,8 @@ The SPEC-A7 is versatile low cost White Rabbit node. It can operate in following
 - stand alone unit enclosed in aluminium box with extended functionality (additional 10MHz-6GHz RF output, Grand Master functionality)
 - stand alone unit enclosed in aluminium box with management interface (via RJ45 and SFP; embedded Linux)
 - as a network card with PTM support; SPEC-A7 works as standard Linux Network Interface Controller (NIC)
-
+- as a mezzanine for Sinara reference clock card ([Wenzel_ref](https://github.com/sinara-hw/Wenzel_ref)
+)
 Module features:
 - dual SFP - WR node, WR Grand Master, WR switch mode
 - PPS, 10MHz/TRIG outputs in default configuration
